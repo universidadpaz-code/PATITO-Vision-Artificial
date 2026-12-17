@@ -1,0 +1,5 @@
+﻿id_envase,fecha,resultado,estado,detalle
+MANUAL-2026-12-16T11:43:27.570,2026-12-16T11:43:27.570,MANUAL,MODBUS_OK,R250: estados verificados por rutina manual; LED por observacion
+20261216_114321_603336-00001,2026-12-16T11:43:45.159,ABIERTO,MODBUS_OK,R250: estados verificados por rutina manual; LED por observacion
+20261216_114321_603336-00002,2026-12-16T11:44:08.083,ABIERTO,MODBUS_OK,R250: estados verificados por rutina manual; LED por observacion
+20261216_114321_603336-00003,2026-12-16T11:44:37.956,DOBLE,MODBUS_OK,R250: estados verificados por rutina manual; LED por observacion

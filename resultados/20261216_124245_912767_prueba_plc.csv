@@ -1,0 +1,18 @@
+﻿fecha,ip,puerto,device_id,funcion,direccion,estado,valor,tiempo_ms,detalle,escritura_fisica
+2026-12-16T12:42:49.217,192.168.0.252,502,1,FC03_SOLO_LECTURA,250,LECTURA_OK,0,1.81,lectura de un registro; no confirma salidas,NO
+2026-12-16T14:10:07.877,192.168.0.252,502,1,FC03_SOLO_LECTURA,250,LECTURA_NO_CONFIRMADA,,1769.9,[Errno 113] No existe ninguna ruta hasta el «host»,NO
+2026-12-16T14:10:10.949,192.168.0.252,502,1,FC03_SOLO_LECTURA,250,LECTURA_NO_CONFIRMADA,,780.49,[Errno 113] No existe ninguna ruta hasta el «host»,NO
+2026-12-16T14:10:19.167,192.168.0.252,502,1,FC03_SOLO_LECTURA,250,LECTURA_NO_CONFIRMADA,,2002.35,timed out,NO
+2026-12-16T14:10:20.165,192.168.0.252,502,1,FC03_SOLO_LECTURA,250,LECTURA_NO_CONFIRMADA,,332.78,[Errno 113] No existe ninguna ruta hasta el «host»,NO
+2026-12-16T14:10:30.166,192.168.0.252,502,1,FC03_SOLO_LECTURA,250,LECTURA_OK,0,1.73,lectura de un registro; no confirma salidas,NO
+2026-12-16T14:12:32.765,192.168.0.252,502,1,FC03_SOLO_LECTURA,250,LECTURA_OK,0,1.63,lectura de un registro; no confirma salidas,NO
+2026-12-16T14:12:36.635,192.168.0.252,502,1,FC03_SOLO_LECTURA,250,LECTURA_OK,0,1.73,lectura de un registro; no confirma salidas,NO
+2026-12-16T14:12:39.767,192.168.0.252,502,1,FC03_SOLO_LECTURA,250,LECTURA_OK,0,1.85,lectura de un registro; no confirma salidas,NO
+2026-12-16T14:12:39.967,192.168.0.252,502,1,FC03_SOLO_LECTURA,250,LECTURA_OK,0,1.65,lectura de un registro; no confirma salidas,NO
+2026-12-16T14:12:40.165,192.168.0.252,502,1,FC03_SOLO_LECTURA,250,LECTURA_OK,0,1.56,lectura de un registro; no confirma salidas,NO
+2026-12-16T14:12:41.175,192.168.0.252,502,1,FC03_SOLO_LECTURA,250,LECTURA_OK,0,1.81,lectura de un registro; no confirma salidas,NO
+2026-12-16T14:12:42.042,192.168.0.252,502,1,FC03_SOLO_LECTURA,250,LECTURA_OK,0,1.96,lectura de un registro; no confirma salidas,NO
+2026-12-16T14:12:50.774,192.168.0.252,502,1,FC03_SOLO_LECTURA,250,LECTURA_OK,0,1.82,lectura de un registro; no confirma salidas,NO
+2026-12-16T14:13:01.433,192.168.0.252,502,1,FC03_SOLO_LECTURA,250,LECTURA_OK,0,1.89,lectura de un registro; no confirma salidas,NO
+2026-12-16T14:13:02.705,192.168.0.252,502,1,FC03_SOLO_LECTURA,250,LECTURA_OK,0,1.64,lectura de un registro; no confirma salidas,NO
+2026-12-16T14:13:02.906,192.168.0.252,502,1,FC03_SOLO_LECTURA,250,LECTURA_OK,0,1.79,lectura de un registro; no confirma salidas,NO

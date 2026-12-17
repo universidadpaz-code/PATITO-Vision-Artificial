@@ -1,0 +1,143 @@
+{
+  "vistas": {
+    "superior": {
+      "localizador": "rojo_completo",
+      "ajuste": "amplio80",
+      "margenes": {
+        "izquierda": [
+          -0.23199275830854774,
+          -0.18781354927908353,
+          -0.034251805985552115,
+          0.12042136003337507
+        ],
+        "derecha": [
+          0.0792987995060534,
+          -0.18781354927908353,
+          0.24057741908644648,
+          0.12042136003337507
+        ]
+      },
+      "clasico": "SVM",
+      "variables": [
+        "gris_media",
+        "gris_std",
+        "saturacion_media",
+        "valor_media",
+        "sobel_media",
+        "laplaciano_var",
+        "rojo_pct",
+        "rojo_exterior_pct",
+        "rojo_interior_pct",
+        "rojo_perfil_col_std",
+        "beige_candidato_pct",
+        "beige_candidato_exterior_pct",
+        "beige_candidato_interior_pct",
+        "beige_candidato_perfil_col_std",
+        "oscuro_pct",
+        "oscuro_exterior_pct",
+        "oscuro_interior_pct",
+        "oscuro_perfil_col_std",
+        "reflejo_candidato_pct",
+        "reflejo_candidato_exterior_pct",
+        "reflejo_candidato_interior_pct",
+        "reflejo_candidato_perfil_col_std",
+        "bordes_pct",
+        "bordes_exterior_pct",
+        "bordes_interior_pct",
+        "bordes_perfil_col_std"
+      ],
+      "cnn": "DS1_depurado"
+    },
+    "lateral": {
+      "localizador": "rojo_sin_franja20",
+      "ajuste": "amplio80",
+      "margenes": {
+        "izquierda": [
+          -0.08824180018988517,
+          -0.17299578059071727,
+          0.05522986909766451,
+          0.16893557807263393
+        ],
+        "derecha": [
+          0.08570393893810241,
+          -0.17299578059071727,
+          0.216467095716517,
+          0.16748435839924447
+        ]
+      },
+      "clasico": "Z56",
+      "variables": [
+        "gris_media",
+        "gris_std",
+        "saturacion_media",
+        "valor_media",
+        "sobel_media",
+        "laplaciano_var",
+        "rojo_pct",
+        "rojo_exterior_pct",
+        "rojo_interior_pct",
+        "rojo_perfil_col_std",
+        "beige_candidato_pct",
+        "beige_candidato_exterior_pct",
+        "beige_candidato_interior_pct",
+        "beige_candidato_perfil_col_std",
+        "oscuro_pct",
+        "oscuro_exterior_pct",
+        "oscuro_interior_pct",
+        "oscuro_perfil_col_std",
+        "reflejo_candidato_pct",
+        "reflejo_candidato_exterior_pct",
+        "reflejo_candidato_interior_pct",
+        "reflejo_candidato_perfil_col_std",
+        "bordes_pct",
+        "bordes_exterior_pct",
+        "bordes_interior_pct",
+        "bordes_perfil_col_std",
+        "z_exterior_sat_media",
+        "z_exterior_valor_media",
+        "z_exterior_gris_std",
+        "z_exterior_rojo_pct",
+        "z_exterior_beige_candidato_pct",
+        "z_exterior_oscuro_pct",
+        "z_exterior_reflejo_candidato_pct",
+        "z_exterior_bordes_pct",
+        "z_exterior_sobel_media",
+        "z_exterior_laplaciano_var",
+        "z_media_sat_media",
+        "z_media_valor_media",
+        "z_media_gris_std",
+        "z_media_rojo_pct",
+        "z_media_beige_candidato_pct",
+        "z_media_oscuro_pct",
+        "z_media_reflejo_candidato_pct",
+        "z_media_bordes_pct",
+        "z_media_sobel_media",
+        "z_media_laplaciano_var",
+        "z_interior_sat_media",
+        "z_interior_valor_media",
+        "z_interior_gris_std",
+        "z_interior_rojo_pct",
+        "z_interior_beige_candidato_pct",
+        "z_interior_oscuro_pct",
+        "z_interior_reflejo_candidato_pct",
+        "z_interior_bordes_pct",
+        "z_interior_sobel_media",
+        "z_interior_laplaciano_var"
+      ],
+      "cnn": "DS3_depurado"
+    }
+  },
+  "clases": [
+    "cerrado_visual",
+    "abierto_visible"
+  ],
+  "normalizacion_iluminacion": false,
+  "umbral_clasico": 0,
+  "umbral_cnn": 0.5,
+  "combinacion": "union",
+  "sklearn": "1.10.0",
+  "torch": "2.11.0+cu130",
+  "epocas": 30,
+  "fuente": "/home/paz-apaza-marcos-leon/BESO_DULCE_AUTOMATIZACION/resultados/fase77_4_2_depuracion/aplicada_20261214_022558_175812",
+  "nota": "Ajuste final con todas las regiones depuradas. Sin evaluacion independiente. Solo demostracion en archivos de imagen; no prueba hermeticidad."
+}

@@ -1,0 +1,8 @@
+{
+  "epocas": 15,
+  "umbral": 0.5,
+  "modelo_origen": "/home/paz-apaza-marcos-leon/BESO_DULCE_AUTOMATIZACION/resultados/fase78_1_candidatos_sellado/20261214_025543_847761",
+  "entrenamiento": "F80, automatico y manual, solo clasificador",
+  "validacion": "F80 CV por producto; F83 reserva ya explorada, identidad entre conjuntos no confirmada",
+  "limitacion": "Diagnostico offline de sellado visible condicionado a individuales de referencia; no es flujo integral ni prueba de hermeticidad. Sin validacion independiente definitiva."
+}

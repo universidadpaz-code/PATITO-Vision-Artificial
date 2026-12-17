@@ -1,0 +1,4 @@
+﻿id_envase,fecha_inicio,fecha_ultima_vista,fecha_fin,resultado,motivo,fuente_camaras,estado_paso,evaluaciones,votos_cerrado,votos_abierto,votos_doble,votos_revisar,transiciones_excluidas,evaluaciones_utiles,votos_utiles_cerrado,votos_utiles_abierto,votos_utiles_doble,votos_utiles_revisar,producto,modo
+20261216_114321_603336-00001,2026-12-16T11:43:37.897,2026-12-16T11:43:44.097,2026-12-16T11:43:45.159,ABIERTO,mayoria sin transiciones exteriores,SUPERIOR+LATERAL,FINALIZADO,13,1,9,0,3,3,10,1,9,0,0,Rikitos,MESA_MANUAL
+20261216_114321_603336-00002,2026-12-16T11:43:59.027,2026-12-16T11:44:07.015,2026-12-16T11:44:08.083,ABIERTO,mayoria sin transiciones exteriores,SUPERIOR+LATERAL,FINALIZADO,16,0,13,0,3,3,13,0,13,0,0,Rikitos,MESA_MANUAL
+20261216_114321_603336-00003,2026-12-16T11:44:27.815,2026-12-16T11:44:36.883,2026-12-16T11:44:37.956,DOBLE,doble detectado y retenido durante el paso,SUPERIOR+LATERAL,FINALIZADO,18,0,10,4,4,3,15,0,10,4,1,Rikitos,MESA_MANUAL

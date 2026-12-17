@@ -1,0 +1,2 @@
+﻿fecha,ip,puerto,device_id,funcion,direccion,estado,valor,tiempo_ms,detalle,escritura_fisica
+2026-12-16T11:43:26.172,192.168.0.252,502,1,FC03_SOLO_LECTURA,250,LECTURA_OK,0,2.99,lectura de un registro; no confirma salidas,NO
